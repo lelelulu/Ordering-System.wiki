@@ -1,5 +1,5 @@
 Welcome to the Ordering System wiki!
-# App  Ordering System (undergraduate project)
+# App  Ordering System 
 
 ## App Overview 
 This app, “Ordering system”, helps customers order some dishes before they arrive restaurant.
