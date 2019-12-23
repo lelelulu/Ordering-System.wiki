@@ -1,7 +1,7 @@
 Welcome to the Ordering System wiki!
 
 ## Project period
-From 15/04/2019 To 15/05/2019,  Postgraduate group project 
+From 15/10/2017 To 15/11/2017,  Postgraduate group project 
 
 ## App Overview 
 This app, “Ordering system”, helps customers order some dishes before they arrive restaurant.
